@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="270" viewBox="0 0 430 270" fill="none">
+<defs>
+<pattern id="grid" width="36" height="20" patternUnits="userSpaceOnUse"><path d="M0 10 18 0 36 10 18 20Z" stroke="#cbc4ff" stroke-width=".6" opacity=".27"/></pattern>
+<radialGradient id="fade"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<mask id="f"><ellipse cx="227" cy="145" rx="230" ry="192" fill="url(#fade)"/></mask>
+<linearGradient id="side"><stop stop-color="#b3a5ff"/><stop offset=".45" stop-color="#7362f3"/><stop offset=".51" stop-color="#5544d8"/><stop offset="1" stop-color="#907aff"/></linearGradient>
+<linearGradient id="top" x1="0" x2="1" y1="0" y2="1"><stop stop-color="white"/><stop offset=".51" stop-color="#e0ddff"/><stop offset="1" stop-color="#ac9eff"/></linearGradient>
+<linearGradient id="under" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#bdb6ff"/><stop offset="1" stop-color="#5643d6"/></linearGradient>
+<g id="layer" stroke="#e4dfff" stroke-width="1.25" stroke-linejoin="round">
+<path fill="url(#side)" d="M-91 0v12q0 5 7 9l74 42q10 6 20 0l74-42q7-4 7-9V0Z"/>
+<path id="face" fill="url(#under)" d="M-84-9-10-50q10-6 20 0L84-9q14 9 0 17L10 50q-10 6-20 0L-84 8Q-98 0-84-9Z"/>
+<path d="m51 37 19-11" stroke-linecap="round" stroke-width="3"/>
+</g>
+<path id="spark" fill="white" d="M0-8Q1-1 7 0 1 1 0 8-1 1-7 0-1-1 0-8Z"/>
+</defs>
+<rect width="430" height="270" fill="url(#grid)" mask="url(#f)"/>
+<g stroke="#c1baff" stroke-width="1.2"><path d="m254 123 82-47 33 18 95-52M207 177l-78 44-50-28H46M215 104l-66-38-37 21-43-25M295 157l82 45 38-21"/><path stroke-dasharray="4 5" d="m354 127 89 49M114 159l-81-46M193 199l-88 51M283 202l123 68M246 67l120-67"/></g>
+<g fill="#e1dcff" stroke="#988afa" stroke-width="3"><circle cx="112" cy="87" r="5"/><circle cx="369" cy="94" r="5"/><circle cx="129" cy="221" r="5"/><circle cx="377" cy="202" r="5"/></g>
+<g transform="translate(239 164)"><use href="#layer"/><use href="#layer" y="-36"/><use href="#layer" y="-72"/>
+<path transform="translate(0 -72)" stroke="white" stroke-width="2" fill="url(#top)" d="M-84-9-10-50q10-6 20 0L84-9q14 9 0 17L10 50q-10 6-20 0L-84 8Q-98 0-84-9Z"/>
+<g transform="matrix(.95 .53 -.95 .53 0 -72)" stroke="#6855e6" stroke-width="5"><path d="M-22-12v13h44v14M0 0v16"/><g fill="#6855e6"><rect x="-29" y="-26" width="14" height="14" rx="3"/><rect x="-7" y="12" width="14" height="14" rx="3"/><rect x="15" y="12" width="14" height="14" rx="3"/></g></g></g>
+<use href="#spark" x="331" y="47"/><use href="#spark" x="117" y="135"/><use href="#spark" x="316" y="213"/><use href="#spark" x="176" y="36"/></svg>

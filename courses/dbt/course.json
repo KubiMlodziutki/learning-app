@@ -1,0 +1,208 @@
+{
+  "name": "dbt Analytics Engineering",
+  "version": "Core 1.11",
+  "url": "https://www.getdbt.com/certifications/analytics-engineer-certification-exam",
+  "guide": "https://www.getdbt.com/dbt-assets/certifications/dbt-certificate-study-guide-version-1-12",
+  "sample": ["tests-015","models-039","debug-022","models-004","models-003","models-027","models-056","govern-001","pipes-005","external-001"],
+  "pass": 65,
+  "minutes": 120,
+  "size": 65,
+  "notes": "Strona egzaminu i tabela w przewodniku (również w wydaniu 1-12) wskazują dbt Core 1.11. Trening obejmuje pytania ABCD. Na egzaminie można też spotkać dopasowywanie, uzupełnianie, wskazanie miejsca, układanie kolejności i ocenę opcji wyświetlanych pojedynczo. Część pozycji może nie być punktowana. Tutaj każdy pełny zestaw prawidłowych odpowiedzi daje jeden punkt. Wagi są przybliżeniem na podstawie zakresu i podziału z próbnych zestawów Exametics. dbt Labs nie podaje udziałów procentowych działów.",
+  "modules": [
+    {
+      "id": "models",
+      "title": "Modele i optymalizacja",
+      "icon": "boxes",
+      "weight": 32,
+      "en": "Developing and optimizing dbt models",
+      "links": [
+        [
+          "Materializacje",
+          "https://docs.getdbt.com/docs/build/materializations"
+        ],
+        [
+          "Przyrosty",
+          "https://docs.getdbt.com/docs/build/incremental-models"
+        ],
+        [
+          "Microbatch",
+          "https://docs.getdbt.com/docs/build/incremental-microbatch"
+        ],
+        [
+          "Próbkowanie",
+          "https://docs.getdbt.com/docs/build/sample-flag"
+        ],
+        [
+          "Snapshoty",
+          "https://docs.getdbt.com/docs/build/snapshots"
+        ],
+        [
+          "Python",
+          "https://docs.getdbt.com/docs/build/python-models"
+        ],
+        [
+          "Uprawnienia",
+          "https://docs.getdbt.com/reference/resource-configs/grants"
+        ],
+        [
+          "Pakiety",
+          "https://docs.getdbt.com/docs/build/packages"
+        ],
+        [
+          "Selektory",
+          "https://docs.getdbt.com/reference/node-selection/graph-operators"
+        ]
+      ]
+    },
+    {
+      "id": "govern",
+      "title": "Zarządzanie modelami",
+      "icon": "shield-check",
+      "weight": 10,
+      "en": "Managing dbt models governance",
+      "links": [
+        [
+          "Kontrakty",
+          "https://docs.getdbt.com/docs/mesh/govern/model-contracts"
+        ],
+        [
+          "Wersjonowanie",
+          "https://docs.getdbt.com/docs/mesh/govern/model-versions"
+        ],
+        [
+          "Dostęp",
+          "https://docs.getdbt.com/reference/resource-configs/access"
+        ],
+        [
+          "Ograniczenia",
+          "https://docs.getdbt.com/reference/resource-properties/constraints"
+        ]
+      ]
+    },
+    {
+      "id": "debug",
+      "title": "Diagnostyka błędów",
+      "icon": "bug",
+      "weight": 14,
+      "en": "Debugging data modeling errors",
+      "links": [
+        [
+          "Diagnostyka",
+          "https://docs.getdbt.com/guides/debug-errors"
+        ],
+        [
+          "Flagi",
+          "https://docs.getdbt.com/reference/global-configs/about-global-configs"
+        ],
+        [
+          "Kompilacja",
+          "https://docs.getdbt.com/reference/commands/compile"
+        ],
+        [
+          "Połączenie",
+          "https://docs.getdbt.com/reference/commands/debug"
+        ]
+      ]
+    },
+    {
+      "id": "pipes",
+      "title": "Potoki danych i wydajność",
+      "icon": "workflow",
+      "weight": 10,
+      "en": "Troubleshooting and optimizing dbt pipelines",
+      "links": [
+        [
+          "Kolejność zadań",
+          "https://docs.getdbt.com/reference/commands/build"
+        ],
+        [
+          "Klonowanie",
+          "https://docs.getdbt.com/reference/commands/clone"
+        ],
+        [
+          "Wybór węzłów",
+          "https://docs.getdbt.com/reference/node-selection/syntax"
+        ]
+      ]
+    },
+    {
+      "id": "tests",
+      "title": "Testy danych i logiki",
+      "icon": "flask-conical",
+      "weight": 16,
+      "en": "Implementing dbt tests",
+      "links": [
+        [
+          "Testy danych",
+          "https://docs.getdbt.com/docs/build/data-tests"
+        ],
+        [
+          "Testy jednostkowe",
+          "https://docs.getdbt.com/docs/build/unit-tests"
+        ],
+        [
+          "Progi",
+          "https://docs.getdbt.com/reference/resource-configs/severity"
+        ],
+        [
+          "Selekcja testów",
+          "https://docs.getdbt.com/reference/node-selection/test-selection-examples"
+        ],
+        [
+          "Testy własne",
+          "https://docs.getdbt.com/best-practices/writing-custom-generic-tests"
+        ]
+      ]
+    },
+    {
+      "id": "external",
+      "title": "Źródła i zależności zewnętrzne",
+      "icon": "network",
+      "weight": 9,
+      "en": "Implementing and maintaining external dependencies",
+      "links": [
+        [
+          "Świeżość",
+          "https://docs.getdbt.com/reference/resource-configs/freshness"
+        ],
+        [
+          "Ekspozycje",
+          "https://docs.getdbt.com/docs/build/exposures"
+        ],
+        [
+          "Źródła",
+          "https://docs.getdbt.com/docs/build/sources"
+        ]
+      ]
+    },
+    {
+      "id": "state",
+      "title": "Stan projektu i ponawianie",
+      "icon": "layers-3",
+      "weight": 9,
+      "en": "Leveraging the dbt state",
+      "links": [
+        [
+          "Stan",
+          "https://docs.getdbt.com/reference/node-selection/methods"
+        ],
+        [
+          "Odroczenie",
+          "https://docs.getdbt.com/reference/node-selection/defer"
+        ],
+        [
+          "Ponowienie",
+          "https://docs.getdbt.com/reference/commands/retry"
+        ],
+        [
+          "Pułapki",
+          "https://docs.getdbt.com/reference/node-selection/state-comparison-caveats"
+        ],
+        [
+          "Artefakty",
+          "https://docs.getdbt.com/reference/artifacts/dbt-artifacts"
+        ]
+      ]
+    }
+  ]
+}
